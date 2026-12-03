@@ -55,6 +55,16 @@ style-guide.md      the challenge style guide
 - Challenge — https://www.frontendmentor.io/challenges/blog-preview-card-ckPaj01IcS
 - Portfolio — https://dimetuuna.github.io/portfolio
 
+
+## Related projects
+
+More front-end work by [Pablo Bermejo](https://github.com/dimetuuna):
+
+- [Portfolio](https://github.com/dimetuuna/portfolio) — the bilingual Next.js site that presents this and every other project.
+- [Intro Section with Dropdown Navigation](https://github.com/dimetuuna/intro-section-dropdown-navigation) — a dropdown navigation that collapses into an accessible mobile menu.
+- [Interactive Card Details Form](https://github.com/dimetuuna/interactive-card-details-form) — a card form with live preview and per-field validation.
+
+
 ## Author
 
 Built by [Pablo Bermejo](https://github.com/dimetuuna).
